@@ -1,2 +1,2 @@
-# evaluacion_impacto_matching
-Evaluación de impacto del Programa de Estancias infantiles utilizando la metodología de matching
+# Ejemplo de repositorio
+Instrucciones par crear, modificar y editar un repo en GitHub
